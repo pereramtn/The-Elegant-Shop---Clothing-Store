@@ -1,0 +1,117 @@
+@charset "utf-8";
+.container-fluid {
+    background-image: -webkit-linear-gradient(270deg,rgba(0,69,78,1.00) 0%,rgba(144,154,156,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(0,69,78,1.00) 0%,rgba(144,154,156,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(0,69,78,1.00) 0%,rgba(144,154,156,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(0,69,78,1.00) 0%,rgba(144,154,156,1.00) 100%);
+}
+.container-fluid .container .navbar.navbar-expand-lg.navbar-light.bg-light {
+    background-image: -webkit-linear-gradient(270deg,rgba(30,69,70,1.00) 0%,rgba(19,77,88,1.00) 27.98%,rgba(66,111,124,1.00) 52.02%,rgba(42,101,124,1.00) 73.57%,rgba(24,77,89,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(30,69,70,1.00) 0%,rgba(19,77,88,1.00) 27.98%,rgba(66,111,124,1.00) 52.02%,rgba(42,101,124,1.00) 73.57%,rgba(24,77,89,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(30,69,70,1.00) 0%,rgba(19,77,88,1.00) 27.98%,rgba(66,111,124,1.00) 52.02%,rgba(42,101,124,1.00) 73.57%,rgba(24,77,89,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(30,69,70,1.00) 0.00%,rgba(19,77,88,1.00) 27.98%,rgba(66,111,124,1.00) 52.02%,rgba(42,101,124,1.00) 73.57%,rgba(24,77,89,1.00) 100.00%);
+}
+.navbar-nav.mr-auto .nav-item .nav-link {
+    color: #E0DDDD;
+}
+.card.col-md-4.col-lg-12 .card-body .btn.btn-primary {
+    background-image: -webkit-linear-gradient(270deg,rgba(184,235,238,1.00) 0%,rgba(133,216,217,1.00) 43.21%,rgba(43,137,149,1.00) 90.05%);
+    background-image: -moz-linear-gradient(270deg,rgba(184,235,238,1.00) 0%,rgba(133,216,217,1.00) 43.21%,rgba(43,137,149,1.00) 90.05%);
+    background-image: -o-linear-gradient(270deg,rgba(184,235,238,1.00) 0%,rgba(133,216,217,1.00) 43.21%,rgba(43,137,149,1.00) 90.05%);
+    background-image: linear-gradient(180deg,rgba(184,235,238,1.00) 0%,rgba(133,216,217,1.00) 43.21%,rgba(43,137,149,1.00) 90.05%);
+    color: #DAD2D3;
+}
+#accordion1 .card #headingOne1 {
+    background-image: -webkit-linear-gradient(270deg,rgba(62,58,58,1.00) 100%,rgba(255,0,0,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(62,58,58,1.00) 100%,rgba(255,0,0,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(62,58,58,1.00) 100%,rgba(255,0,0,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(62,58,58,1.00) 100%,rgba(255,0,0,1.00) 100%);
+}
+#accordion1 .card #headingTwo1 {
+    background-color: #342E2E;
+}
+#accordion1 .card #collapseTwo1 {
+    background-image: -webkit-linear-gradient(270deg,rgba(60,56,56,1.00) 96.58%,rgba(71,67,67,1.00) 96.58%,rgba(255,0,0,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(60,56,56,1.00) 96.58%,rgba(71,67,67,1.00) 96.58%,rgba(255,0,0,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(60,56,56,1.00) 96.58%,rgba(71,67,67,1.00) 96.58%,rgba(255,0,0,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(60,56,56,1.00) 96.58%,rgba(71,67,67,1.00) 96.58%,rgba(255,0,0,1.00) 100%);
+}
+#accordion1 .card #headingThree1 {
+    background-color: #342D2D;
+}
+#headingOne1 .mb-0 a {
+    color: #ECEAEB;
+}
+#headingTwo1 .mb-0 .collapsed {
+    color: #DBD6D6;
+}
+#headingThree1 .mb-0 .collapsed {
+    color: #CEC5C6;
+}
+.container-fluid .container footer {
+    color: #DECECE;
+}
+.container-fluid .container .text-center {
+    font-family: aladin;
+    font-weight: 400;
+    font-style: normal;
+    color: #BFBFBF;
+    font-size: large;
+}
+.row .col-lg-4 .card.col-md-4.col-lg-12 {
+    background-image: -webkit-linear-gradient(270deg,rgba(223,214,214,1.00) 0%,rgba(126,121,121,1.00) 24.66%,rgba(82,81,81,1.00) 56.58%,rgba(53,51,51,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(223,214,214,1.00) 0%,rgba(126,121,121,1.00) 24.66%,rgba(82,81,81,1.00) 56.58%,rgba(53,51,51,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(223,214,214,1.00) 0%,rgba(126,121,121,1.00) 24.66%,rgba(82,81,81,1.00) 56.58%,rgba(53,51,51,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(223,214,214,1.00) 0%,rgba(126,121,121,1.00) 24.66%,rgba(82,81,81,1.00) 56.58%,rgba(53,51,51,1.00) 100%);
+}
+blockquote .text-center.text-uppercase font {
+    color: #2D2B2C;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    font-size: x-large;
+}
+.container blockquote .text-center.text-uppercase {
+    border: thick groove #5FADA8;
+}
+h4 ul li {
+    color: #7F8887;
+    font-family: alfa-slab-one;
+    font-style: normal;
+    font-weight: 400;
+}
+.navbar-nav.mr-auto .nav-item .nav-link {
+    background-color: #232B2C;
+    background-image: -webkit-linear-gradient(270deg,rgba(138,133,133,1.00) 0%,rgba(73,73,73,1.00) 43.32%,rgba(10,9,9,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(138,133,133,1.00) 0%,rgba(73,73,73,1.00) 43.32%,rgba(10,9,9,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(138,133,133,1.00) 0%,rgba(73,73,73,1.00) 43.32%,rgba(10,9,9,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(138,133,133,1.00) 0%,rgba(73,73,73,1.00) 43.32%,rgba(10,9,9,1.00) 100%);
+}
+.container-fluid .container footer {
+    background-color: #C9C7C7;
+    color: #747474;
+}
+.carousel-item.active .carousel-caption h2 {
+    color: #B8CCCF;
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+    font-style: normal;
+    font-weight: bolder;
+    font-size: xx-large;
+}
+.col-lg-3 .btn.btn-dark h5 {
+    color: #B2BBBE;
+    font-style: normal;
+    font-weight: 400;
+    font-family: almendra-sc;
+}
+.navbar-nav.mr-auto .nav-item .nav-link {
+    font-style: normal;
+    font-weight: bold;
+    font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, sans-serif;
+    font-variant: normal;
+    color: #C8BB51;
+    background-color: #093734;
+    background-image: -webkit-linear-gradient(270deg,rgba(14,68,71,1.00) 4.25%,rgba(5,38,36,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(14,68,71,1.00) 4.25%,rgba(5,38,36,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(14,68,71,1.00) 4.25%,rgba(5,38,36,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(14,68,71,1.00) 4.25%,rgba(5,38,36,1.00) 100%);
+}

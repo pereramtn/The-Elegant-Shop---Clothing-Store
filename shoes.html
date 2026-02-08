@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoe Market</title>
+	<script src="script.js"></script>
+    <style>
+        /* Add your CSS styling here */
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+
+        .shoe-listing {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .shoe {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+    <link href="shoes.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header>
+        <h1>Shoe Market</h1>
+        <!-- Add your logo here -->
+        <img src="logo.jpg" alt="Shoe Market Logo" width="149" height="100">
+    </header>
+
+    <div class="shoe-listing">
+        <!-- Example shoes - replace with your own content -->
+        <div class="shoe">
+            <h2>POLO Shoe</h2>
+            <!-- Add product image -->
+            <img src="polo.jpg" width="438">
+            <p>Price: $199</p>
+            <button onclick="addToCart('Nike Shoe',199)">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>Nike Shoe</h2>
+            <!-- Add product image -->
+            <img src="most popular.jpg" width="392">
+            <p>Price: $237</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>SPORT Shoe</h2>
+            <!-- Add product image -->
+            <img src= "basketball.jpg"width="200" height="268">
+            <p>Price: $172</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>Nike Shoe</h2>
+            <!-- Add product image -->
+            <img src="new line.jpg" width="392">
+            <p>Price: $99</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>SNEAKERS</h2>
+            <!-- Add product image -->
+            <img src="leather sneakers.jpg" width="220">
+            <p>Price: $300</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>REEBOCK SHOE</h2>
+            <!-- Add product image -->
+            <img src="reebock sneakes.jpg" width="457">
+            <p>Price: $100</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>LEATHER BOOTS</h2>
+            <!-- Add product image -->
+            <img src="leather sneakers.jpg" width="220">
+            <p>Price: $299</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>SNEAKERS(NIKE)</h2>
+            <!-- Add product image -->
+            <img src="nike sneakers.jpg" width="412">
+            <p>Price: $100</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>PLANE SHOE</h2>
+            <!-- Add product image -->
+            <img src="white sneakers.jpg" width="220">
+            <p>Price: $71</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>
+
+        <div class="shoe">
+            <h2>DEACKSHOE</h2>
+            <!-- Add product image -->
+            <img src="the greatest sneaker.jpg"width="377">
+            <p>Price: $399</p>
+            <button onclick="addToCart('Nike Shoe')">Add to Cart</button>
+        </div>      
+
+        <!-- Add more shoes here -->
+
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Shoe Market. All rights reserved.</p>
+    </footer>
+
+    <script>

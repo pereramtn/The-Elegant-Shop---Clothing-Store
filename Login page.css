@@ -1,0 +1,18 @@
+@charset "utf-8";
+body h1 strong {
+    color: #000000;
+    font-style: normal;
+    font-weight: 800;
+    font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, serif;
+    font-size: larger;
+}
+body h1 s {
+    color: #61ACBF;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    opacity: 1;
+}
+body a button {
+    background-color: #39B9BA;
+    border-color: #39B9BA;
+    font-size: larger;
+}
